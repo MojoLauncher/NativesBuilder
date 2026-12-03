@@ -27,7 +27,7 @@ jobs:
       - name: Setup cmake
         uses: jwlawson/actions-setup-cmake@v2
         with:
-          cmake-version: '3.18.x'
+          cmake-version: '3.26.x'
       - name: Setup CCache
         uses: jianmingyong/ccache-action@v1
         with:
