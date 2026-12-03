@@ -29,7 +29,7 @@ jobs:
       - name: Setup CCache
         uses: jianmingyong/ccache-action@v1
         with:
-          ccache-key-prefix: ccache_cache_
+          ccache-key-prefix: ccache_cache_1
           max-size: 150M
       - name: Apply ZSTD patches
         run: |
