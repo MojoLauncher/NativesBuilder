@@ -66,7 +66,6 @@ jobs:
         env:
           # NDK always passes -g and AGP embeds a config hash in the build dir, which would otherwise end up in the cache key
           CCACHE_NOHASHDIR: "true"
-          CCACHE_BASEDIR: ${{ github.workspace }}
         run: gradle :app:assembleRelease
       - name: Upload AAR
         uses: actions/upload-artifact@v4
