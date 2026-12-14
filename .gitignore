@@ -17,4 +17,5 @@ local.properties
 /app/build
 /app/.cxx
 /app/src/main/zstd-dh
-.vscode/settings.json
+/.vscode/settings.json
+/.serena/
