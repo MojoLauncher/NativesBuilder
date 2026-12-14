@@ -4,6 +4,8 @@ if(CCACHE_PROGRAM)
     set(CMAKE_C_COMPILER_LAUNCHER "${CCACHE_PROGRAM}")
     set(CMAKE_CXX_COMPILER_LAUNCHER "${CCACHE_PROGRAM}")
     message(STATUS "Using ccache: ${CCACHE_PROGRAM}")
+else()
+    message(WARNING "ccache not found, building without a compiler cache")
 endif()
 
 project("Libraries")
